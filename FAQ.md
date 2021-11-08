@@ -1,5 +1,3 @@
-## FAQ
-
 This list a list of common recurring issues with SLAW.
 
 * __I ran SLAW the processing and I don't have an output__
