@@ -21,7 +21,7 @@ As peakpicking algorithm typically includes a lot of parameters, SLAW includes p
 - __peaks_deconvolution/noise_level__: (_Float_). The minimum feature height for a feature to be kept. It is different from __noise_level_ms1__ as it is a threshold applied to the detected peaks after the peakpicking is finished.
 - __peaks_deconvolution/ms2_mz_tol__: (_Float_). The tolerance in Dalton to map a an MS2 precursor to a peak.
 - __peaks_deconvolution/ms2_rt_tol__: (_Float_). The tolerance in minutes to map an MS2 precursor to a peak.
-- __peaktable_filter__: (_String_). A string describing the postprocessing to apply to the peaktable. The default is to only take the 30000 most intense peaks. This is especially useful to handle large-scale acquisition on complex matrix which can reach the hundred of thousands of features on long gradients. You can find more informations here: (INCOMING)
+- __peaktable_filter__: (_String_). A string describing the postprocessing to apply to the peaktable. The default is to only take the 30000 most intense peaks. This is especially useful to handle large-scale acquisition on complex matrix which can reach the hundred of thousands of features on long gradients. You can find more information here: (INCOMING)
 
 
 #### FeatureFinderMetabo only:

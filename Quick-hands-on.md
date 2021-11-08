@@ -6,14 +6,14 @@ To quickly process some LC-MS you need to accomplish the following steps:
     3. Pull the workflow from the DockerHub `docker pull adelabriere/slaw:stable`
 
 
-2. __Pick your demo data:__ Some demo data are provided here (https://github.com/adelabriere/SLAW/tree/master/test_data/mzML.zip). If you want to pick your own data, go to step 3. If not you can jump to step 4.
+2. __Pick your demo data:__ Some demo data are provided here (https://github.com/zamboni-lab/SLAW/tree/master/test_data/mzML.zip). If you want to pick your own data, go to step 3. If not you can jump to step 4.
 
-3. __Format your inputs__ (Optional do only if you use your own data) 
+3. __Format your inputs__ (Optional do only if you use your own data)
 
-The input of SLAW is centroided LC-MS mzML files. They can be centroided using [MSconvert](http://proteowizard.sourceforge.net/download.html) software. 
+The input of SLAW is centroided LC-MS mzML files. They can be centroided using [MSconvert](http://proteowizard.sourceforge.net/download.html) software.
 
 The mzML files that you want to process all need to be stored in the same folder. Information about the sample need to be provided in a CSV file called summary.csv. This .csv file should only contain 2 columns, _path_ and a _type_ column. _path_ should contain the unique name of the mzML files. _type_ should contain informations about the sample class:
-    * __QC__: Pooled QC. all QCs files are supposed to be exactly identical in theory. 
+    * __QC__: Pooled QC. all QCs files are supposed to be exactly identical in theory.
     * __blank__: Any blank which should be subtracted.
     * __MS2__: Any file which should not be peak picked and from which only the MS2 needs to be extracted.
     * __sample__: File for which MS1 peak picking need to be accomplished and MS2 spectra need to be extracted.

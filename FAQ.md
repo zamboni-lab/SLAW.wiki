@@ -16,11 +16,12 @@ To optimize the peakpicking parameters, SLAW has to run some peakpicking. This c
 * __I have a strange error message that I don t understand.__
 
 The most common cause of failed processing is the lack of centroidization
-I am working on the the error message all the time, but as SLAW call a lot of R and python package and different software, it is sometimes hard to make clear error messages. Don t hesitate to open a github issue.
+As SLAW call a lot of R and python package and different softwares, it is sometimes hard to make clear error messages. Don t hesitate to open a github issue.
 
 * __The datamatrix is too big to process__
-SLAW id very sensitive with optimized parameters, as it was mainly designed with large-scale clinical study in mind. If you are looking for natural product with very complex matrix, especially on longer gradient, this can become very hard to work with. You can use a filter 
+SLAW id very sensitive with optimized parameters, as it was mainly designed with large-scale clinical study in mind. If you are looking for natural product with very complex matrix and complex matrices, especially on longer gradient, this can become very hard to work with. You can use a filter one the peaktable before alignment as described [here](https://github.com/zamboni-lab/SLAW/wiki/Peaktable-filter)
+
 
 * __Anything else__
 
-Please report or ask in the [Github issues tracker](https://github.com/zamboni-lab/SLAW/issues), so that other can benefits from your experience: SLAW will be actively maintained and developped in the next few years.
+Please report or ask in the [Github issues tracker](https://github.com/zamboni-lab/SLAW/issues), so that other can benefits from your experience: SLAW will be actively maintained and developed in the next few years.
